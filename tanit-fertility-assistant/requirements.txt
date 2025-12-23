@@ -1,0 +1,41 @@
+# Core UI & Infrastructure
+gradio==4.36.1
+fastapi==0.108.0
+uvicorn==0.27.0
+
+# ML Frameworks
+torch==2.1.2
+torchvision==0.16.2
+transformers==4.38.2
+pillow==10.2.0
+
+# Vision Models (VLM)
+# Qwen3-VL recommended for medical document understanding
+qwen-vl-utils==0.0.5
+timm==0.9.12
+
+# Speech & Audio
+faster-whisper==0.10.1
+librosa==0.10.1
+numpy==1.24.3
+soundfile==0.12.1
+pyaudio==0.2.13
+
+# RAG & Document Processing
+llama-index==0.9.50
+faiss-cpu==1.7.4
+microsoft-graphrag==0.6.0
+pdf2image==1.16.3
+pytesseract==0.3.10
+
+# LLM Model Management
+ollama==0.1.32
+peft==0.7.1
+bitsandbytes==0.42.0
+trl==0.7.11
+
+# Utility
+python-dotenv==1.0.0
+pydantic==2.5.3
+httpx==0.25.2
+aiofiles==23.2.1
